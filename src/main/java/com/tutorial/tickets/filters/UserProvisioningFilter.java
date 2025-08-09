@@ -1,6 +1,6 @@
 package com.tutorial.tickets.filters;
 
-import com.tutorial.tickets.domain.User;
+import com.tutorial.tickets.domain.entities.User;
 import com.tutorial.tickets.repositories.UserRepository;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

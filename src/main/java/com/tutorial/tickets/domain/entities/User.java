@@ -1,4 +1,4 @@
-package com.tutorial.tickets.domain;
+package com.tutorial.tickets.domain.entities;
 
 import jakarta.persistence.*;
 import lombok.*;
