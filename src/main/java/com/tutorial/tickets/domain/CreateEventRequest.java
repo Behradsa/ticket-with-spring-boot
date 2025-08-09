@@ -1,7 +1,6 @@
 package com.tutorial.tickets.domain;
 
 import com.tutorial.tickets.domain.entities.EventStatusEnum;
-import com.tutorial.tickets.domain.entities.User;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
